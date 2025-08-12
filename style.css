@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: antiquewhite;
+}
+.container {
+    margin-bottom: 20px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+
+  background-color: red;
+  justify-content: center;
+  align-items: center;
+
+  margin-left: auto;
+  margin-right: auto;
+  padding: 80px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  transition: background-color 3s ease-in-out 0.3s;
+  
+  box-shadow: 10px 0 0 10px;
+}
+
+.container:hover{
+    background-color: orange
+}
+
+.img {
+  width: 142px;
+  height: 169px;
+}
+.fa-brands{
+    color: gray;
+    padding: 10px;
+}
